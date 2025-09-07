@@ -1,0 +1,43 @@
+body {
+  background-color: bisque;
+}
+
+h1 {
+  color: brown;
+  text-align: center;
+  margin-top: 30px;
+  font-size: 40px;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.galeria {
+  height: 80%;
+  width: 100%;
+  display: flex;
+  margin: 5% auto 0;
+  box-sizing: border-box;
+}
+
+.imagem-box {
+  flex: 1;
+  margin: 0 5px;
+  overflow: hidden;
+  transition: flex 0.5s ease;
+}
+
+.imagem-box img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+/* Ao passar o mouse, a imagem ocupa todo espaço */
+.imagem-box:hover {
+  flex: 5;
+  /* Faz ela crescer */
+}
+
+.imagem-box:hover img {
+  transform: scale(1.1);
+}
